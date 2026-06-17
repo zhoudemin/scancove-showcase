@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zhoudemin.github.io/scancove-showcase/sitemap.xml
+
